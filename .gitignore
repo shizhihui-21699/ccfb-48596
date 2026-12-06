@@ -16,3 +16,13 @@ node_modules/
 __pycache__/
 .venv/
 venv/
+
+# Go build outputs
+/bin/
+/aqua-server
+/aqua-server-*
+*.test
+
+# local verification screenshots/logs
+/tmp-*.png
+*.local.log
